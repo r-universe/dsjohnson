@@ -14,6 +14,9 @@
 [submodule "crawlUtils"]
 	path = crawlUtils
 	url = https://github.com/dsjohnson/crawlUtils
+[submodule "ctmcCore"]
+	path = ctmcCore
+	url = https://github.com/bmcclintock/ctmcCore
 [submodule "ctmmUtils"]
 	path = ctmmUtils
 	url = https://github.com/dsjohnson/ctmmUtils
